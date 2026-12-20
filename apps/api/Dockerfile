@@ -9,7 +9,7 @@
 # The base is Debian, not Alpine, because the lockfile's platform binaries and this tier's tests
 # resolve against glibc. It is Debian 13 because Debian 12 has moved to its long-term-support
 # team, which patches fewer packages.
-FROM node:24.22.0-trixie-slim@sha256:a6155384446670e9719bdc4fd0ebe4d4b29fb32a8d6aa523da3547a6cfbcf22c AS base
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS base
 
 # `corepack install` reads the pnpm version from the root manifest's `packageManager` field, so
 # this file does not pin pnpm. The cache is world-readable because the runtime runs as `node`.
